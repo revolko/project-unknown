@@ -1,5 +1,11 @@
 def main():
-    print("Hello from project-unknown!")
+    while True:
+        match command := input("$ "):
+            case "exit":
+                print("exited")
+                break
+            case _:
+                print(command)
 
 
 if __name__ == "__main__":
